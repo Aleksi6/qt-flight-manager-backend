@@ -1,0 +1,28 @@
+# Qt / Qt Creator
+*.pro.user*
+*.qmake.stash
+*.autosave
+
+# Build output
+build-*/
+debug/
+release/
+*.o
+*.obj
+
+# Binaries
+*.exe
+*.dll
+*.so
+
+# IDE
+.vscode/
+.idea/
+.vs/
+
+# OS junk
+Thumbs.db
+.DS_Store
+
+# Archives
+*.zip
